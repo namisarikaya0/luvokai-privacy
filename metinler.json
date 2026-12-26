@@ -1,0 +1,843 @@
+{
+ "surum": 4,
+ "aydinlatma": {
+  "tr": [
+   [
+    "Kısaca",
+    "Derslerin ve ilerlemen telefonunda durur, hesap gerekmez. Ücretsiz sürümde reklam çıkar; reklamları Google gösterir ve bunun için telefonundan bazı teknik bilgiler alır. Premium’da reklam yoktur."
+   ],
+   [
+    "Veri sorumlusu",
+    "6698 sayılı Kişisel Verilerin Korunması Kanunu’na (KVKK) göre veri sorumlusu Abdullah Altun’dur (Algonity Soft). Adresimiz: info@algonitysoft.com"
+   ],
+   [
+    "Telefonunda duranlar",
+    "Seçimlerin, öğrendiğin kelimeler, test sonuçların ve serin telefonunda saklanır. Telefonunun kendi yedeklemesi açıksa bu bilgiler ve arka plan fotoğrafın senin yedeğine girebilir."
+   ],
+   [
+    "Google yedeği",
+    "İstersen Google hesabınla giriş yaparsın. O zaman ilerlemen ve ayarların kendi Google Drive’ında, yalnız bu uygulamanın gördüğü gizli bir alana kaydedilir. E-posta adresin yalnızca telefonunda durur. Uygulama Drive’ındaki öteki dosyaları göremez, bize hiçbir şey gelmez."
+   ],
+   [
+    "Reklamlar",
+    "Reklamları Google AdMob gösterir. Google bunun için IP adresini ve ondan çıkan yaklaşık konumunu, varsa reklam kimliğini, cihaz bilgilerini, çökme ve performans kayıtlarını, uygulamayla ve reklamlarla etkileşimini işler. Google’dan davranışına göre seçilmemiş reklam isteriz. Kelimelerin ve ilerlemen reklam için paylaşılmaz. Reklam kimliğini telefonunun gizlilik ayarlarından yönetebilirsin. Premium açıkken reklam istenmez."
+   ],
+   [
+    "Abonelik",
+    "Aylık premium’un ödemesini Google Play ya da App Store alır. Kart bilgilerin bize gelmez; telefonunda yalnızca aboneliğin sürüp sürmediği ve tarihi durur."
+   ],
+   [
+    "Fotoğraflar",
+    "Arka plan için seçtiğin fotoğraf uygulamanın klasörüne kopyalanır, kimseye gönderilmez. Seçmediğin fotoğrafları uygulama görmez."
+   ],
+   [
+    "Ses",
+    "Kelimeleri telefonunun kendi konuşma sesi okur. O sesin nasıl çalıştığını telefonunun ayarları belirler."
+   ],
+   [
+    "Rozet paylaşırsan",
+    "Rozet görseli yalnızca senin seçtiğin uygulamaya gider."
+   ],
+   [
+    "Bize yazarsan",
+    "E-posta adresin ve yazdıkların yalnızca sana yanıt vermek için kullanılır."
+   ],
+   [
+    "Amaç, yöntem ve hukuki sebep",
+    "Telefonundaki bilgiler sen uygulamayı kullanırken kendiliğinden oluşur; dersleri, testleri ve hatırlatmayı çalıştırmaya yarar ve bunun için gereklidir (KVKK m. 5/2-c). Google yedeği açık rızana dayanır (m. 5/1). Mesajların, sana yanıt vermedeki meşru menfaatimize dayanır (m. 5/2-f). Reklamlar, uygulamayı ücretsiz sunabilmedeki meşru menfaatimize dayanır (m. 5/2-f); izin gereken ülkelerde önce sana sorulur. Abonelik bilgisi aramızdaki sözleşme için gereklidir (m. 5/2-c)."
+   ],
+   [
+    "Kimlere aktarılır?",
+    "Bilgilerini satmayız. Reklam çıkarken yukarıda yazılan teknik bilgiler, sunucuları yurt dışında da olabilen Google’a gider. Google yedeğini açarsan yedeğin, Google’ın yurt dışında da olabilen sunucularındaki kendi hesabına yazılır. Bize yazdığın mesajlar e-posta hizmeti sağlayıcımızdan geçer."
+   ],
+   [
+    "Bu metnin güncel hali",
+    "Uygulama bu metnin ve Açık Rıza Metni’nin güncel halini GitHub’dan indirir. GitHub bu sırada IP adresini görür; sunucuları yurt dışında olabilir. Öğrendiklerin ve seçimlerin gönderilmez. Bu, seni doğru bilgilendirme yükümlülüğümüz için gereklidir (KVKK m. 5/2-ç)."
+   ],
+   [
+    "Silmek",
+    "Uygulamayı kaldırınca kayıtlar telefonundan silinir. Google yedeğini Ayarlar’dan ya da Google Drive’ın ayarlarından silebilirsin."
+   ],
+   [
+    "Hakların",
+    "KVKK’nın 11. maddesindeki haklarını kullanmak için bize yazabilirsin; örneğin hangi bilgilerinin işlendiğini öğrenmek, bunların düzeltilmesini ya da silinmesini istemek için."
+   ]
+  ],
+  "en": [
+   [
+    "In short",
+    "Your lessons and progress stay on your phone, and no account is needed. The free version shows ads; Google serves them and receives some technical information from your phone to do so. Premium has no ads."
+   ],
+   [
+    "Data controller",
+    "Under the Turkish Personal Data Protection Law No. 6698 (KVKK), the data controller is Abdullah Altun (Algonity Soft). Our address: info@algonitysoft.com"
+   ],
+   [
+    "What stays on your phone",
+    "Your choices, the words you learned, your test results and your streak are stored on your phone. If your phone's own backup is on, this information and your background photo may be included in your backup."
+   ],
+   [
+    "Google backup",
+    "You can sign in with your Google account if you like. Your progress and settings are then saved in your own Google Drive, in a hidden area only this app can see. Your email address stays only on your phone. The app can't see the other files in your Drive, and nothing is sent to us."
+   ],
+   [
+    "Ads",
+    "Ads are served by Google AdMob. For this, Google processes your IP address and the approximate location derived from it, your advertising ID if there is one, device information, crash and performance data, and how you interact with the app and ads. We ask Google for ads that are not chosen based on your behavior. Your words and progress are not shared for ads. You can manage your advertising ID in your phone's privacy settings. No ads are requested while Premium is on."
+   ],
+   [
+    "Subscription",
+    "Google Play or the App Store takes the payment for monthly premium. Your card details never reach us; your phone only keeps whether the subscription is active and its date."
+   ],
+   [
+    "Photos",
+    "The photo you choose as a background is copied to the app's folder and isn't sent to anyone. The app can't see photos you don't choose."
+   ],
+   [
+    "Sound",
+    "Words are read by your phone's own speech voice. Your phone's settings determine how that voice works."
+   ],
+   [
+    "If you share a badge",
+    "The badge image goes only to the app you choose."
+   ],
+   [
+    "If you write to us",
+    "Your email address and what you write are used only to reply to you."
+   ],
+   [
+    "Purpose, method and legal basis",
+    "The information on your phone is created automatically as you use the app. It runs the lessons, tests and reminder and is necessary for that (KVKK art. 5/2-c). Google backup is based on your explicit consent (art. 5/1). Your messages are handled on the basis of our legitimate interest in replying to you (art. 5/2-f). Ads are based on our legitimate interest in offering the app for free (art. 5/2-f); in countries that require consent, you are asked first. Subscription information is necessary for the contract between us (art. 5/2-c)."
+   ],
+   [
+    "Who receives it?",
+    "We don't sell your information. When ads are shown, the technical information listed above goes to Google, whose servers may be outside Türkiye. If you turn on Google backup, the backup is written to your own account on Google's servers, which may be outside Türkiye. Messages you send us pass through our email provider."
+   ],
+   [
+    "Up-to-date version of this text",
+    "The app downloads the up-to-date version of this text and of the Explicit Consent Text from GitHub. GitHub sees your IP address when this happens; its servers may be outside Türkiye. What you learn and your choices are not sent. This is necessary for our duty to inform you correctly (KVKK art. 5/2-ç)."
+   ],
+   [
+    "Deleting",
+    "When you remove the app, its data is deleted from your phone. You can delete the Google backup in Settings or in your Google Drive settings."
+   ],
+   [
+    "Your rights",
+    "You can write to us to use your rights under article 11 of the KVKK, for example to learn which of your information is processed or to ask for it to be corrected or deleted."
+   ]
+  ],
+  "es": [
+   [
+    "En resumen",
+    "Tus lecciones y tu progreso se quedan en tu teléfono y no hace falta cuenta. La versión gratuita muestra anuncios; los sirve Google, que recibe para ello algunos datos técnicos de tu teléfono. Premium no tiene anuncios."
+   ],
+   [
+    "Responsable de los datos",
+    "Según la Ley turca de Protección de Datos Personales n.º 6698 (KVKK), el responsable de los datos es Abdullah Altun (Algonity Soft). Nuestra dirección: info@algonitysoft.com"
+   ],
+   [
+    "Lo que se queda en tu teléfono",
+    "Tus elecciones, las palabras aprendidas, los resultados de los tests y tu racha se guardan en tu teléfono. Si la copia de seguridad del teléfono está activada, esos datos y tu foto de fondo pueden incluirse en tu copia."
+   ],
+   [
+    "Copia en Google",
+    "Si quieres, puedes iniciar sesión con tu cuenta de Google. Entonces tu progreso y tus ajustes se guardan en tu propio Google Drive, en un espacio oculto que solo ve esta aplicación. Tu correo se queda solo en tu teléfono. La aplicación no puede ver los demás archivos de tu Drive y a nosotros no nos llega nada."
+   ],
+   [
+    "Anuncios",
+    "Los anuncios los muestra Google AdMob. Para ello, Google trata tu dirección IP y la ubicación aproximada que se deduce de ella, tu ID de publicidad si existe, datos del dispositivo, datos de fallos y rendimiento, y tu interacción con la app y los anuncios. Pedimos a Google anuncios que no se eligen según tu comportamiento. Tus palabras y tu progreso no se comparten para anuncios. Puedes gestionar el ID de publicidad en los ajustes de privacidad del teléfono. Con Premium activo no se piden anuncios."
+   ],
+   [
+    "Suscripción",
+    "Google Play o App Store cobra el premium mensual. Los datos de tu tarjeta no nos llegan; en tu teléfono solo se guarda si la suscripción está activa y su fecha."
+   ],
+   [
+    "Fotos",
+    "La foto que eliges como fondo se copia en la carpeta de la aplicación y no se envía a nadie. La aplicación no ve las fotos que no eliges."
+   ],
+   [
+    "Sonido",
+    "Las palabras las lee la voz de tu propio teléfono. Los ajustes del teléfono determinan cómo funciona esa voz."
+   ],
+   [
+    "Si compartes una insignia",
+    "La imagen de la insignia solo va a la aplicación que elijas."
+   ],
+   [
+    "Si nos escribes",
+    "Tu correo y lo que escribas se usan solo para responderte."
+   ],
+   [
+    "Finalidad, método y base legal",
+    "La información de tu teléfono se crea automáticamente al usar la aplicación. Sirve para las lecciones, los tests y el recordatorio, y es necesaria para ello (KVKK art. 5/2-c). La copia en Google se basa en tu consentimiento explícito (art. 5/1). Tus mensajes se tratan por nuestro interés legítimo en responderte (art. 5/2-f). Los anuncios se basan en nuestro interés legítimo en ofrecer la aplicación gratis (art. 5/2-f); en los países que exigen consentimiento, se te pregunta antes. La información de la suscripción es necesaria para el contrato entre nosotros (art. 5/2-c)."
+   ],
+   [
+    "¿Quién la recibe?",
+    "No vendemos tu información. Al mostrar anuncios, los datos técnicos indicados arriba llegan a Google, cuyos servidores pueden estar fuera de Turquía. Si activas la copia en Google, se guarda en tu propia cuenta en los servidores de Google, que pueden estar fuera de Turquía. Los mensajes que nos envías pasan por nuestro proveedor de correo."
+   ],
+   [
+    "Versión actual de este texto",
+    "La aplicación descarga de GitHub la versión actual de este texto y del texto de consentimiento explícito. GitHub ve entonces tu dirección IP; sus servidores pueden estar fuera de Turquía. No se envía lo que aprendes ni tus elecciones. Es necesario para cumplir nuestro deber de informarte correctamente (KVKK art. 5/2-ç)."
+   ],
+   [
+    "Eliminar",
+    "Al desinstalar la aplicación, los datos se borran de tu teléfono. Puedes eliminar la copia de Google desde Ajustes o desde los ajustes de Google Drive."
+   ],
+   [
+    "Tus derechos",
+    "Puedes escribirnos para ejercer tus derechos según el artículo 11 de la KVKK, por ejemplo, para saber qué datos tuyos se tratan o pedir que se corrijan o eliminen."
+   ]
+  ],
+  "pt": [
+   [
+    "Em resumo",
+    "Suas lições e seu progresso ficam no seu celular, e não é preciso ter conta. A versão gratuita mostra anúncios; eles são exibidos pelo Google, que recebe algumas informações técnicas do seu celular para isso. O Premium não tem anúncios."
+   ],
+   [
+    "Controlador dos dados",
+    "Segundo a Lei turca de Proteção de Dados Pessoais nº 6698 (KVKK), o controlador dos dados é Abdullah Altun (Algonity Soft). Nosso endereço: info@algonitysoft.com"
+   ],
+   [
+    "O que fica no seu celular",
+    "Suas escolhas, as palavras aprendidas, os resultados dos testes e sua sequência ficam guardados no seu celular. Se o backup do próprio celular estiver ativado, essas informações e sua foto de fundo podem entrar no seu backup."
+   ],
+   [
+    "Backup no Google",
+    "Se quiser, você pode entrar com sua conta do Google. Assim, seu progresso e suas configurações ficam no seu próprio Google Drive, em uma área oculta que só este aplicativo vê. Seu e-mail fica só no seu celular. O aplicativo não vê os outros arquivos do seu Drive e nada é enviado para nós."
+   ],
+   [
+    "Anúncios",
+    "Os anúncios são exibidos pelo Google AdMob. Para isso, o Google trata seu endereço IP e a localização aproximada obtida dele, seu ID de publicidade, se houver, dados do dispositivo, dados de falhas e desempenho e sua interação com o app e os anúncios. Pedimos ao Google anúncios que não são escolhidos pelo seu comportamento. Suas palavras e seu progresso não são compartilhados para anúncios. Você pode gerenciar o ID de publicidade nas configurações de privacidade do celular. Com o Premium ativo, nenhum anúncio é solicitado."
+   ],
+   [
+    "Assinatura",
+    "O Google Play ou a App Store cobra o premium mensal. Os dados do seu cartão não chegam até nós; no seu celular fica apenas se a assinatura está ativa e a data dela."
+   ],
+   [
+    "Fotos",
+    "A foto que você escolhe como fundo é copiada para a pasta do aplicativo e não é enviada a ninguém. O aplicativo não vê as fotos que você não escolhe."
+   ],
+   [
+    "Som",
+    "As palavras são lidas pela voz do seu próprio celular. Os ajustes do celular determinam como essa voz funciona."
+   ],
+   [
+    "Se você compartilhar uma medalha",
+    "A imagem da medalha vai apenas para o app que você escolher."
+   ],
+   [
+    "Se você escrever para nós",
+    "Seu e-mail e o que você escrever são usados apenas para responder a você."
+   ],
+   [
+    "Finalidade, método e base legal",
+    "As informações no seu celular são criadas automaticamente quando você usa o aplicativo. Elas servem para as lições, os testes e o lembrete e são necessárias para isso (KVKK art. 5/2-c). O backup no Google se baseia no seu consentimento explícito (art. 5/1). Suas mensagens são tratadas com base no nosso interesse legítimo em responder a você (art. 5/2-f). Os anúncios se baseiam no nosso interesse legítimo em oferecer o aplicativo de graça (art. 5/2-f); nos países que exigem consentimento, você é consultado antes. As informações da assinatura são necessárias para o contrato entre nós (art. 5/2-c)."
+   ],
+   [
+    "Quem recebe?",
+    "Não vendemos suas informações. Quando há anúncios, as informações técnicas listadas acima vão para o Google, cujos servidores podem ficar fora da Turquia. Se você ativar o backup no Google, ele será gravado na sua própria conta nos servidores do Google, que podem ficar fora da Turquia. As mensagens que você nos envia passam pelo nosso provedor de e-mail."
+   ],
+   [
+    "Versão atual deste texto",
+    "O aplicativo baixa do GitHub a versão atual deste texto e do texto de consentimento explícito. Nesse momento, o GitHub vê seu endereço IP; os servidores dele podem estar fora da Turquia. O que você aprende e suas escolhas não são enviados. Isso é necessário para cumprir nosso dever de informar você corretamente (KVKK art. 5/2-ç)."
+   ],
+   [
+    "Exclusão",
+    "Ao remover o aplicativo, os dados são apagados do seu celular. Você pode excluir o backup do Google nas configurações do aplicativo ou nas do Google Drive."
+   ],
+   [
+    "Seus direitos",
+    "Você pode nos escrever para exercer seus direitos previstos no artigo 11 da KVKK, por exemplo, para saber quais dados seus são tratados ou pedir a correção ou exclusão deles."
+   ]
+  ],
+  "de": [
+   [
+    "Kurz gesagt",
+    "Deine Lektionen und dein Fortschritt bleiben auf deinem Handy, ein Konto ist nicht nötig. Die kostenlose Version zeigt Werbung; Google liefert sie aus und erhält dafür einige technische Daten von deinem Handy. Premium ist werbefrei."
+   ],
+   [
+    "Verantwortlicher",
+    "Verantwortlicher nach dem türkischen Datenschutzgesetz Nr. 6698 (KVKK) ist Abdullah Altun (Algonity Soft). Unsere Adresse: info@algonitysoft.com"
+   ],
+   [
+    "Was auf deinem Handy bleibt",
+    "Deine Auswahl, die gelernten Wörter, deine Testergebnisse und deine Serie werden auf deinem Handy gespeichert. Wenn das eigene Backup deines Handys eingeschaltet ist, können diese Daten und dein Hintergrundfoto in deinem Backup enthalten sein."
+   ],
+   [
+    "Google-Backup",
+    "Wenn du möchtest, kannst du dich mit deinem Google-Konto anmelden. Dann werden dein Fortschritt und deine Einstellungen in deinem eigenen Google Drive gespeichert, in einem versteckten Bereich, den nur diese App sieht. Deine E-Mail-Adresse bleibt nur auf deinem Handy. Die App kann die anderen Dateien in deinem Drive nicht sehen, und wir erhalten nichts."
+   ],
+   [
+    "Werbung",
+    "Die Werbung liefert Google AdMob. Google verarbeitet dafür deine IP-Adresse und den daraus abgeleiteten ungefähren Standort, deine Werbe-ID, falls vorhanden, Geräteinformationen, Absturz- und Leistungsdaten und deine Interaktion mit der App und der Werbung. Wir fordern bei Google Werbung an, die nicht nach deinem Verhalten ausgewählt wird. Deine Wörter und dein Fortschritt werden nicht für Werbung weitergegeben. Die Werbe-ID kannst du in den Datenschutzeinstellungen deines Handys verwalten. Mit Premium wird keine Werbung angefordert."
+   ],
+   [
+    "Abo",
+    "Die Zahlung für das monatliche Premium läuft über Google Play oder den App Store. Deine Kartendaten erreichen uns nicht; auf deinem Handy steht nur, ob das Abo aktiv ist, und sein Datum."
+   ],
+   [
+    "Fotos",
+    "Das Foto, das du als Hintergrund wählst, wird in den Ordner der App kopiert und an niemanden gesendet. Fotos, die du nicht auswählst, sieht die App nicht."
+   ],
+   [
+    "Ton",
+    "Die Wörter liest die Sprachausgabe deines Handys vor. Wie sie arbeitet, bestimmen die Einstellungen deines Handys."
+   ],
+   [
+    "Wenn du ein Abzeichen teilst",
+    "Das Bild des Abzeichens geht nur an die App, die du auswählst."
+   ],
+   [
+    "Wenn du uns schreibst",
+    "Deine E-Mail-Adresse und deine Nachricht werden nur verwendet, um dir zu antworten."
+   ],
+   [
+    "Zweck, Art der Erhebung und Rechtsgrundlage",
+    "Die Daten auf deinem Handy entstehen automatisch, während du die App nutzt. Sie dienen den Lektionen, Tests und der Erinnerung und sind dafür erforderlich (KVKK Art. 5/2-c). Das Google-Backup beruht auf deiner ausdrücklichen Einwilligung (Art. 5/1). Deine Nachrichten verarbeiten wir aufgrund unseres berechtigten Interesses, dir zu antworten (Art. 5/2-f). Die Werbung beruht auf unserem berechtigten Interesse, die App kostenlos anzubieten (Art. 5/2-f); in Ländern mit Einwilligungspflicht wirst du vorher gefragt. Die Abo-Daten sind für den Vertrag zwischen uns erforderlich (Art. 5/2-c)."
+   ],
+   [
+    "Wer erhält die Daten?",
+    "Wir verkaufen deine Daten nicht. Bei Werbung gehen die oben genannten technischen Daten an Google, dessen Server auch außerhalb der Türkei stehen können. Wenn du das Google-Backup einschaltest, wird es in deinem eigenen Konto auf Servern von Google gespeichert, die auch außerhalb der Türkei stehen können. Nachrichten an uns laufen über unseren E-Mail-Anbieter."
+   ],
+   [
+    "Aktuelle Fassung dieses Textes",
+    "Die App lädt die aktuelle Fassung dieses Textes und der ausdrücklichen Einwilligung von GitHub herunter. Dabei sieht GitHub deine IP-Adresse; die Server können außerhalb der Türkei stehen. Was du lernst und was du auswählst, wird nicht gesendet. Das ist nötig, damit wir unsere Pflicht erfüllen, dich richtig zu informieren (KVKK Art. 5/2-ç)."
+   ],
+   [
+    "Löschen",
+    "Wenn du die App entfernst, werden ihre Daten von deinem Handy gelöscht. Das Google-Backup kannst du in den Einstellungen der App oder von Google Drive löschen."
+   ],
+   [
+    "Deine Rechte",
+    "Du kannst uns schreiben, um deine Rechte nach Artikel 11 des KVKK auszuüben, zum Beispiel um zu erfahren, welche deiner Daten verarbeitet werden, oder um sie berichtigen oder löschen zu lassen."
+   ]
+  ],
+  "fr": [
+   [
+    "En bref",
+    "Tes leçons et ta progression restent sur ton téléphone, aucun compte n'est nécessaire. La version gratuite affiche des publicités ; Google les diffuse et reçoit pour cela certaines informations techniques de ton téléphone. Premium est sans publicité."
+   ],
+   [
+    "Responsable du traitement",
+    "Selon la loi turque n° 6698 sur la protection des données personnelles (KVKK), le responsable du traitement est Abdullah Altun (Algonity Soft). Notre adresse : info@algonitysoft.com"
+   ],
+   [
+    "Ce qui reste sur ton téléphone",
+    "Tes choix, les mots appris, tes résultats aux tests et ta série sont enregistrés sur ton téléphone. Si la sauvegarde du téléphone est activée, ces informations et ta photo de fond peuvent figurer dans ta sauvegarde."
+   ],
+   [
+    "Sauvegarde Google",
+    "Si tu veux, tu peux te connecter avec ton compte Google. Ta progression et tes réglages sont alors enregistrés dans ton propre Google Drive, dans un espace caché que seule cette application peut voir. Ton adresse e-mail reste uniquement sur ton téléphone. L'application ne voit pas les autres fichiers de ton Drive et rien ne nous est envoyé."
+   ],
+   [
+    "Publicité",
+    "Les publicités sont diffusées par Google AdMob. Pour cela, Google traite ton adresse IP et la position approximative qui en découle, ton identifiant publicitaire s'il existe, des informations sur l'appareil, des données de plantage et de performance, et tes interactions avec l'appli et les publicités. Nous demandons à Google des publicités qui ne sont pas choisies selon ton comportement. Tes mots et ta progression ne sont pas partagés à des fins publicitaires. Tu peux gérer l'identifiant publicitaire dans les réglages de confidentialité du téléphone. Aucune publicité n'est demandée quand Premium est actif."
+   ],
+   [
+    "Abonnement",
+    "Google Play ou l'App Store encaisse le paiement du premium mensuel. Tes données de carte ne nous parviennent pas ; ton téléphone garde seulement l'état de l'abonnement et sa date."
+   ],
+   [
+    "Photos",
+    "La photo choisie comme fond est copiée dans le dossier de l'application et n'est envoyée à personne. L'application ne voit pas les photos que tu ne choisis pas."
+   ],
+   [
+    "Son",
+    "Les mots sont lus par la voix de ton propre téléphone. Ses réglages déterminent le fonctionnement de cette voix."
+   ],
+   [
+    "Si tu partages un badge",
+    "L'image du badge va uniquement à l'application que tu choisis."
+   ],
+   [
+    "Si tu nous écris",
+    "Ton adresse e-mail et ton message servent uniquement à te répondre."
+   ],
+   [
+    "Finalité, méthode et base légale",
+    "Les informations sur ton téléphone sont créées automatiquement quand tu utilises l'application. Elles servent aux leçons, aux tests et au rappel, et sont nécessaires pour cela (KVKK art. 5/2-c). La sauvegarde Google repose sur ton consentement explicite (art. 5/1). Tes messages sont traités sur la base de notre intérêt légitime à te répondre (art. 5/2-f). La publicité repose sur notre intérêt légitime à proposer l'application gratuitement (art. 5/2-f) ; dans les pays où un consentement est requis, on te le demande d'abord. Les informations d'abonnement sont nécessaires au contrat entre nous (art. 5/2-c)."
+   ],
+   [
+    "Qui les reçoit ?",
+    "Nous ne vendons pas tes informations. Quand une publicité est affichée, les informations techniques citées plus haut sont transmises à Google, dont les serveurs peuvent se trouver hors de Turquie. Si tu actives la sauvegarde Google, elle est enregistrée dans ton propre compte sur les serveurs de Google, qui peuvent se trouver hors de Turquie. Les messages que tu nous envoies passent par notre fournisseur de messagerie."
+   ],
+   [
+    "Version à jour de ce texte",
+    "L'application télécharge depuis GitHub la version à jour de ce texte et du texte de consentement explicite. GitHub voit alors ton adresse IP ; ses serveurs peuvent se trouver hors de Turquie. Ce que tu apprends et tes choix ne sont pas envoyés. C'est nécessaire pour remplir notre obligation de t'informer correctement (KVKK art. 5/2-ç)."
+   ],
+   [
+    "Suppression",
+    "Quand tu supprimes l'application, ses données sont effacées de ton téléphone. Tu peux supprimer la sauvegarde Google dans les réglages de l'application ou de Google Drive."
+   ],
+   [
+    "Tes droits",
+    "Tu peux nous écrire pour exercer tes droits prévus à l'article 11 de la KVKK, par exemple pour savoir quelles données sont traitées ou demander leur correction ou leur suppression."
+   ]
+  ],
+  "it": [
+   [
+    "In breve",
+    "Le lezioni e i progressi restano sul telefono e non serve un account. La versione gratuita mostra pubblicità; la fornisce Google, che per questo riceve alcune informazioni tecniche dal telefono. Premium è senza pubblicità."
+   ],
+   [
+    "Titolare del trattamento",
+    "Secondo la legge turca n. 6698 sulla protezione dei dati personali (KVKK), il titolare del trattamento è Abdullah Altun (Algonity Soft). Il nostro indirizzo: info@algonitysoft.com"
+   ],
+   [
+    "Cosa resta sul tuo telefono",
+    "Le tue scelte, le parole imparate, i risultati dei test e la tua serie sono salvati sul tuo telefono. Se il backup del telefono è attivo, questi dati e la foto di sfondo possono essere inclusi nel tuo backup."
+   ],
+   [
+    "Backup su Google",
+    "Se vuoi, puoi accedere con il tuo account Google. I tuoi progressi e le impostazioni vengono salvati nel tuo Google Drive, in uno spazio nascosto che solo questa app può vedere. Il tuo indirizzo e-mail resta solo sul telefono. L'app non vede gli altri file del tuo Drive e a noi non arriva nulla."
+   ],
+   [
+    "Pubblicità",
+    "La pubblicità è fornita da Google AdMob. Per questo Google tratta il tuo indirizzo IP e la posizione approssimativa che ne deriva, l'ID pubblicità se presente, informazioni sul dispositivo, dati su arresti anomali e prestazioni e la tua interazione con l'app e gli annunci. Chiediamo a Google annunci non scelti in base al tuo comportamento. Le tue parole e i tuoi progressi non vengono condivisi per la pubblicità. Puoi gestire l'ID pubblicità nelle impostazioni di privacy del telefono. Con Premium attivo non viene richiesta pubblicità."
+   ],
+   [
+    "Abbonamento",
+    "Il pagamento del premium mensile passa da Google Play o App Store. I dati della carta non arrivano a noi; sul telefono restano solo lo stato dell'abbonamento e la data."
+   ],
+   [
+    "Foto",
+    "La foto che scegli come sfondo viene copiata nella cartella dell'app e non viene inviata a nessuno. L'app non vede le foto che non scegli."
+   ],
+   [
+    "Audio",
+    "Le parole sono lette dalla voce del tuo telefono. Le impostazioni del telefono determinano come funziona quella voce."
+   ],
+   [
+    "Se condividi una medaglia",
+    "L'immagine della medaglia va solo all'app che scegli."
+   ],
+   [
+    "Se ci scrivi",
+    "Il tuo indirizzo e-mail e ciò che scrivi servono solo per risponderti."
+   ],
+   [
+    "Finalità, modalità e base giuridica",
+    "Le informazioni sul telefono si creano automaticamente mentre usi l'app. Servono per lezioni, test e promemoria e sono necessarie a questo scopo (KVKK art. 5/2-c). Il backup su Google si basa sul tuo consenso esplicito (art. 5/1). I tuoi messaggi sono trattati in base al nostro legittimo interesse a risponderti (art. 5/2-f). La pubblicità si basa sul nostro legittimo interesse a offrire l’app gratis (art. 5/2-f); nei paesi in cui serve il consenso, te lo chiediamo prima. I dati dell’abbonamento sono necessari per il contratto tra noi (art. 5/2-c)."
+   ],
+   [
+    "Chi li riceve?",
+    "Non vendiamo le tue informazioni. Quando compare la pubblicità, i dati tecnici indicati sopra vanno a Google, i cui server possono trovarsi fuori dalla Turchia. Se attivi il backup su Google, viene salvato nel tuo account sui server di Google, che possono trovarsi fuori dalla Turchia. I messaggi che ci invii passano dal nostro fornitore di posta."
+   ],
+   [
+    "Versione aggiornata di questo testo",
+    "L'app scarica da GitHub la versione aggiornata di questo testo e del testo di consenso esplicito. In quel momento GitHub vede il tuo indirizzo IP; i suoi server possono trovarsi fuori dalla Turchia. Ciò che impari e le tue scelte non vengono inviati. È necessario per rispettare il nostro obbligo di informarti correttamente (KVKK art. 5/2-ç)."
+   ],
+   [
+    "Eliminazione",
+    "Quando rimuovi l'app, i suoi dati vengono cancellati dal telefono. Puoi eliminare il backup di Google dalle impostazioni dell'app o di Google Drive."
+   ],
+   [
+    "I tuoi diritti",
+    "Puoi scriverci per esercitare i tuoi diritti secondo l'articolo 11 della KVKK, ad esempio per sapere quali tuoi dati sono trattati o chiederne la correzione o la cancellazione."
+   ]
+  ],
+  "ru": [
+   [
+    "Коротко",
+    "Уроки и прогресс хранятся на твоём телефоне, аккаунт не нужен. В бесплатной версии есть реклама; её показывает Google и получает для этого некоторые технические данные с телефона. В Премиум рекламы нет."
+   ],
+   [
+    "Оператор данных",
+    "Согласно турецкому Закону о защите персональных данных № 6698 (KVKK), оператор данных — Abdullah Altun (Algonity Soft). Наш адрес: info@algonitysoft.com"
+   ],
+   [
+    "Что хранится на телефоне",
+    "Твои настройки, выученные слова, результаты тестов и серия хранятся на твоём телефоне. Если включено резервное копирование телефона, эти данные и фото фона могут попасть в твою резервную копию."
+   ],
+   [
+    "Копия в Google",
+    "При желании можно войти в аккаунт Google. Тогда прогресс и настройки сохраняются на твоём собственном Google Диске, в скрытой области, которую видит только это приложение. Адрес почты остаётся только на телефоне. Приложение не видит другие файлы на Диске, а мы ничего не получаем."
+   ],
+   [
+    "Реклама",
+    "Рекламу показывает Google AdMob. Для этого Google обрабатывает твой IP-адрес и примерное местоположение по нему, рекламный идентификатор, если он есть, данные об устройстве, данные о сбоях и производительности, взаимодействие с приложением и рекламой. Мы запрашиваем у Google рекламу, которая не подбирается по твоему поведению. Слова и прогресс для рекламы не передаются. Рекламным идентификатором можно управлять в настройках конфиденциальности телефона. Пока включён Премиум, реклама не запрашивается."
+   ],
+   [
+    "Подписка",
+    "Оплату месячного Премиум принимает Google Play или App Store. Данные карты к нам не попадают; на телефоне хранится только состояние подписки и её дата."
+   ],
+   [
+    "Фотографии",
+    "Фото, выбранное для фона, копируется в папку приложения и никому не отправляется. Фото, которые ты не выбираешь, приложение не видит."
+   ],
+   [
+    "Звук",
+    "Слова читает голос твоего телефона. Как он работает, определяют настройки телефона."
+   ],
+   [
+    "Если ты делишься наградой",
+    "Изображение награды отправляется только в выбранное тобой приложение."
+   ],
+   [
+    "Если ты нам напишешь",
+    "Адрес почты и текст письма используются только для ответа тебе."
+   ],
+   [
+    "Цель, способ и правовое основание",
+    "Данные на телефоне создаются автоматически, когда ты пользуешься приложением. Они нужны для уроков, тестов и напоминания и необходимы для этого (KVKK, ст. 5/2-c). Копия в Google основана на твоём явном согласии (ст. 5/1). Письма обрабатываются на основании нашего законного интереса ответить тебе (ст. 5/2-f). Реклама основана на нашем законном интересе предлагать приложение бесплатно (ст. 5/2-f); в странах, где нужно согласие, мы сначала спрашиваем. Данные о подписке необходимы для договора между нами (ст. 5/2-c)."
+   ],
+   [
+    "Кому передаются данные?",
+    "Мы не продаём твои данные. При показе рекламы перечисленные выше технические данные передаются Google, серверы которого могут находиться за пределами Турции. Если включить копию в Google, она сохраняется в твоём аккаунте на серверах Google, которые могут находиться за пределами Турции. Письма нам проходят через нашего почтового провайдера."
+   ],
+   [
+    "Актуальная версия этого текста",
+    "Приложение загружает актуальную версию этого текста и текста явного согласия с GitHub. При этом GitHub видит твой IP-адрес; его серверы могут находиться за пределами Турции. То, что ты учишь, и твой выбор не отправляются. Это нужно, чтобы выполнить нашу обязанность правильно тебя информировать (KVKK, ст. 5/2-ç)."
+   ],
+   [
+    "Удаление",
+    "При удалении приложения его данные стираются с телефона. Копию в Google можно удалить в настройках приложения или Google Диска."
+   ],
+   [
+    "Твои права",
+    "Чтобы воспользоваться правами по статье 11 KVKK, напиши нам: например, чтобы узнать, какие твои данные обрабатываются, или попросить их исправить или удалить."
+   ]
+  ],
+  "ar": [
+   [
+    "باختصار",
+    "تبقى دروسك وتقدمك على هاتفك، ولا حاجة إلى حساب. تعرض النسخة المجانية إعلانات تقدمها Google، وتتلقى لذلك بعض المعلومات التقنية من هاتفك. لا إعلانات في بريميوم."
+   ],
+   [
+    "المسؤول عن البيانات",
+    "وفقًا لقانون حماية البيانات الشخصية التركي رقم 6698 (KVKK)، المسؤول عن البيانات هو Abdullah Altun (Algonity Soft). عنواننا: info@algonitysoft.com"
+   ],
+   [
+    "ما يبقى على هاتفك",
+    "تُحفظ اختياراتك والكلمات التي تعلمتها ونتائج اختباراتك وتتابعك على هاتفك. إذا كان النسخ الاحتياطي في هاتفك مفعّلًا فقد تدخل هذه المعلومات وصورة الخلفية في نسختك الاحتياطية."
+   ],
+   [
+    "نسخة Google الاحتياطية",
+    "يمكنك تسجيل الدخول بحساب Google إن أردت. عندها يُحفظ تقدمك وإعداداتك في Google Drive الخاص بك، في مساحة مخفية لا يراها إلا هذا التطبيق. يبقى بريدك الإلكتروني على هاتفك فقط. لا يستطيع التطبيق رؤية ملفاتك الأخرى في Drive، ولا يصلنا أي شيء."
+   ],
+   [
+    "الإعلانات",
+    "تعرض Google AdMob الإعلانات. ولهذا تعالج Google عنوان IP الخاص بك والموقع التقريبي المستنتج منه، ومعرّف الإعلانات إن وُجد، ومعلومات الجهاز، وبيانات الأعطال والأداء، وتفاعلك مع التطبيق والإعلانات. نطلب من Google إعلانات لا تُختار وفقًا لسلوكك. لا تُشارَك كلماتك ولا تقدمك لأغراض الإعلانات. يمكنك إدارة معرّف الإعلانات من إعدادات الخصوصية في هاتفك. لا تُطلب إعلانات عندما يكون بريميوم مفعّلًا."
+   ],
+   [
+    "الاشتراك",
+    "تتولى Google Play أو App Store دفع بريميوم الشهري. لا تصلنا بيانات بطاقتك؛ ولا يحفظ هاتفك سوى حالة الاشتراك وتاريخه."
+   ],
+   [
+    "الصور",
+    "تُنسخ الصورة التي تختارها للخلفية إلى مجلد التطبيق ولا تُرسل إلى أحد. لا يرى التطبيق الصور التي لا تختارها."
+   ],
+   [
+    "الصوت",
+    "يقرأ الكلمات صوت النطق في هاتفك. إعدادات هاتفك هي التي تحدد طريقة عمل هذا الصوت."
+   ],
+   [
+    "إذا شاركت وسامًا",
+    "تذهب صورة الوسام فقط إلى التطبيق الذي تختاره."
+   ],
+   [
+    "إذا راسلتنا",
+    "يُستخدم بريدك الإلكتروني وما تكتبه للرد عليك فقط."
+   ],
+   [
+    "الغرض والطريقة والأساس القانوني",
+    "تُنشأ المعلومات على هاتفك تلقائيًا أثناء استخدامك للتطبيق. وهي تشغّل الدروس والاختبارات والتذكير، وضرورية لذلك (KVKK المادة 5/2-c). تستند نسخة Google الاحتياطية إلى موافقتك الصريحة (المادة 5/1). وتُعالَج رسائلك استنادًا إلى مصلحتنا المشروعة في الرد عليك (المادة 5/2-f). تستند الإعلانات إلى مصلحتنا المشروعة في تقديم التطبيق مجانًا (المادة 5/2-f)؛ وفي البلدان التي تشترط الموافقة نسألك أولًا. ومعلومات الاشتراك ضرورية للعقد بيننا (المادة 5/2-c)."
+   ],
+   [
+    "من يتلقى البيانات؟",
+    "لا نبيع معلوماتك. عند عرض الإعلانات تصل المعلومات التقنية المذكورة أعلاه إلى Google التي قد تكون خوادمها خارج تركيا. إذا فعّلت نسخة Google الاحتياطية فستُكتب في حسابك الخاص على خوادم Google التي قد تكون خارج تركيا. وتمر الرسائل التي ترسلها إلينا عبر مزوّد البريد الإلكتروني لدينا."
+   ],
+   [
+    "النسخة الحالية من هذا النص",
+    "ينزّل التطبيق النسخة الحالية من هذا النص ومن نص الموافقة الصريحة من GitHub. يرى GitHub عندها عنوان IP الخاص بك، وقد تكون خوادمه خارج تركيا. لا يُرسل ما تتعلمه ولا اختياراتك. هذا ضروري للوفاء بواجبنا في إعلامك بشكل صحيح (KVKK المادة 5/2-ç)."
+   ],
+   [
+    "الحذف",
+    "عند إزالة التطبيق تُحذف بياناته من هاتفك. يمكنك حذف نسخة Google من إعدادات التطبيق أو من إعدادات Google Drive."
+   ],
+   [
+    "حقوقك",
+    "يمكنك مراسلتنا لممارسة حقوقك وفق المادة 11 من KVKK، مثل معرفة معلوماتك التي تُعالَج أو طلب تصحيحها أو حذفها."
+   ]
+  ],
+  "ja": [
+   [
+    "概要",
+    "レッスンと進み具合はスマホの中に保存され、アカウントは不要です。無料版には広告が出ます。広告はGoogleが配信し、そのためにスマホの技術情報の一部を受け取ります。プレミアムに広告はありません。"
+   ],
+   [
+    "データ管理者",
+    "トルコの個人データ保護法第6698号（KVKK）に基づくデータ管理者はAbdullah Altun (Algonity Soft)です。連絡先：info@algonitysoft.com"
+   ],
+   [
+    "スマホに残るもの",
+    "選んだ設定、覚えた単語、テストの結果、連続日数は、スマホの中に保存されます。スマホ本体のバックアップがオンの場合、これらの情報と背景の写真がバックアップに含まれることがあります。"
+   ],
+   [
+    "Googleバックアップ",
+    "希望する場合はGoogleアカウントでログインできます。学習記録と設定は、あなた自身のGoogleドライブの、このアプリだけが見られる非公開の領域に保存されます。メールアドレスはスマホの中だけに残ります。アプリはドライブのほかのファイルを見ることができず、開発者には何も送られません。"
+   ],
+   [
+    "広告",
+    "広告はGoogle AdMobが配信します。そのためGoogleは、IPアドレスとそこから推定されるおおよその位置、広告ID（ある場合）、端末情報、クラッシュやパフォーマンスのデータ、アプリや広告への操作を処理します。行動に基づいて選ばれない広告をGoogleにリクエストしています。単語や進み具合が広告のために共有されることはありません。広告IDはスマホのプライバシー設定で管理できます。プレミアムの間は広告をリクエストしません。"
+   ],
+   [
+    "定期購入",
+    "月額プレミアムの支払いはGoogle PlayまたはApp Storeが受け付けます。カード情報は当方に届きません。スマホには定期購入が有効かどうかと日付だけが保存されます。"
+   ],
+   [
+    "写真",
+    "背景に選んだ写真はアプリのフォルダーにコピーされ、誰にも送信されません。選んでいない写真をアプリが見ることはありません。"
+   ],
+   [
+    "音声",
+    "単語はスマホの読み上げ音声が読みます。音声の動作はスマホの設定で決まります。"
+   ],
+   [
+    "バッジを共有する場合",
+    "バッジの画像は、選んだアプリにだけ送られます。"
+   ],
+   [
+    "お問い合わせいただいた場合",
+    "メールアドレスと内容は、返信のためだけに使います。"
+   ],
+   [
+    "目的・方法・法的根拠",
+    "スマホの中の情報は、アプリを使うと自動的に作られます。レッスン、テスト、リマインダーを動かすために必要です（KVKK第5条2項c）。Googleバックアップは、あなたの明示的な同意に基づきます（第5条1項）。お問い合わせは、返信するという正当な利益に基づいて扱います（第5条2項f）。広告は、アプリを無料で提供するという正当な利益に基づきます（第5条2項f）。同意が必要な国では、先に確認します。定期購入の情報は、契約のために必要です（第5条2項c）。"
+   ],
+   [
+    "誰に渡されますか？",
+    "情報を販売することはありません。広告が表示されるとき、上記の技術情報がGoogleに送られます。サーバーはトルコ国外にある可能性があります。Googleバックアップをオンにすると、トルコ国外にある可能性もあるGoogleのサーバー上の、あなた自身のアカウントに保存されます。お問い合わせのメールは、当方のメールサービス事業者を経由します。"
+   ],
+   [
+    "この文章の最新版",
+    "アプリは、この文章と明示的同意文の最新版をGitHubからダウンロードします。その際、GitHubにはIPアドレスが見えます。サーバーはトルコ国外にある場合があります。学習内容や選択は送信されません。これは、正しくお知らせする義務を果たすために必要です（KVKK第5条2項ç）。"
+   ],
+   [
+    "削除",
+    "アプリを削除すると、データもスマホから消えます。Googleのバックアップは、アプリの設定またはGoogleドライブの設定から削除できます。"
+   ],
+   [
+    "あなたの権利",
+    "KVKK第11条の権利を行使するには、お問い合わせください。たとえば、どの情報が扱われているかを知ること、訂正や削除を求めることができます。"
+   ]
+  ],
+  "ko": [
+   [
+    "요약",
+    "레슨과 진도는 휴대폰에 저장되며 계정이 필요하지 않습니다. 무료 버전에는 광고가 나옵니다. 광고는 Google이 제공하며 이를 위해 휴대폰의 일부 기술 정보를 받습니다. 프리미엄에는 광고가 없습니다."
+   ],
+   [
+    "개인정보 처리자",
+    "튀르키예 개인정보 보호법 제6698호(KVKK)에 따른 개인정보 처리자는 Abdullah Altun (Algonity Soft)입니다. 연락처: info@algonitysoft.com"
+   ],
+   [
+    "휴대폰에 남는 것",
+    "선택한 설정, 배운 단어, 테스트 결과, 연속 학습 기록은 휴대폰에 저장됩니다. 휴대폰 자체 백업이 켜져 있으면 이 정보와 배경 사진이 백업에 포함될 수 있습니다."
+   ],
+   [
+    "Google 백업",
+    "원하면 Google 계정으로 로그인할 수 있습니다. 그러면 학습 기록과 설정이 내 Google Drive에서 이 앱만 볼 수 있는 숨겨진 공간에 저장됩니다. 이메일 주소는 휴대폰에만 남습니다. 앱은 Drive의 다른 파일을 볼 수 없으며 개발자에게는 아무것도 전송되지 않습니다."
+   ],
+   [
+    "광고",
+    "광고는 Google AdMob이 제공합니다. 이를 위해 Google은 IP 주소와 이를 통해 추정한 대략적인 위치, 광고 ID(있는 경우), 기기 정보, 비정상 종료 및 성능 데이터, 앱 및 광고와의 상호작용을 처리합니다. 저희는 행동에 따라 선택되지 않은 광고를 Google에 요청합니다. 단어와 진도는 광고를 위해 공유되지 않습니다. 광고 ID는 휴대폰의 개인정보 보호 설정에서 관리할 수 있습니다. 프리미엄 이용 중에는 광고를 요청하지 않습니다."
+   ],
+   [
+    "구독",
+    "월간 프리미엄 결제는 Google Play 또는 App Store에서 처리합니다. 카드 정보는 저희에게 전달되지 않으며, 휴대폰에는 구독 상태와 날짜만 저장됩니다."
+   ],
+   [
+    "사진",
+    "배경으로 고른 사진은 앱 폴더에 복사되며 누구에게도 전송되지 않습니다. 고르지 않은 사진은 앱이 볼 수 없습니다."
+   ],
+   [
+    "소리",
+    "단어는 휴대폰의 음성이 읽어 줍니다. 음성의 작동 방식은 휴대폰 설정에 따라 달라집니다."
+   ],
+   [
+    "배지를 공유하는 경우",
+    "배지 이미지는 내가 고른 앱으로만 전송됩니다."
+   ],
+   [
+    "문의하는 경우",
+    "이메일 주소와 내용은 답변하는 데에만 사용됩니다."
+   ],
+   [
+    "목적, 방법 및 법적 근거",
+    "휴대폰의 정보는 앱을 사용할 때 자동으로 만들어지며 레슨, 테스트, 알림을 실행하는 데 필요합니다(KVKK 제5조 2항 c). Google 백업은 명시적 동의를 근거로 합니다(제5조 1항). 문의 메시지는 답변을 위한 정당한 이익을 근거로 처리합니다(제5조 2항 f). 광고는 앱을 무료로 제공하기 위한 정당한 이익을 근거로 합니다(제5조 2항 f). 동의가 필요한 국가에서는 먼저 묻습니다. 구독 정보는 계약을 위해 필요합니다(제5조 2항 c)."
+   ],
+   [
+    "누구에게 전달되나요?",
+    "정보를 판매하지 않습니다. 광고가 표시될 때 위에 적힌 기술 정보가 Google로 전달되며, 서버는 튀르키예 밖에 있을 수 있습니다. Google 백업을 켜면 튀르키예 밖에 있을 수도 있는 Google 서버의 내 계정에 저장됩니다. 보내신 메시지는 저희 이메일 서비스 제공업체를 거칩니다."
+   ],
+   [
+    "이 글의 최신 버전",
+    "앱은 이 글과 명시적 동의서의 최신 버전을 GitHub에서 내려받아요. 이때 GitHub는 IP 주소를 볼 수 있고, 서버는 튀르키예 밖에 있을 수 있어요. 배운 내용과 선택은 전송되지 않아요. 이는 정확히 알릴 의무를 지키는 데 필요해요(KVKK 제5조 2항 ç)."
+   ],
+   [
+    "삭제",
+    "앱을 삭제하면 기록도 휴대폰에서 지워집니다. Google 백업은 앱 설정이나 Google Drive 설정에서 삭제할 수 있습니다."
+   ],
+   [
+    "내 권리",
+    "KVKK 제11조의 권리를 행사하려면 문의해 주세요. 예를 들어 어떤 정보가 처리되는지 확인하거나 정정 또는 삭제를 요청할 수 있습니다."
+   ]
+  ]
+ },
+ "riza": {
+  "tr": [
+   [
+    "Neye rıza veriyorsun?",
+    "Google yedeğini açarsan ilerlemenin, ayarlarının ve Google e-posta adresinin yedekleme için işlenmesine; ilerlemen ve ayarlarının, Google’ın yurt dışında da olabilen sunucularındaki kendi Drive hesabına kaydedilmesine."
+   ],
+   [
+    "Zorunlu mu?",
+    "Hayır. Rıza vermezsen yalnızca Google yedeği kapalı kalır, uygulamanın geri kalanı aynı çalışır."
+   ],
+   [
+    "Rızanı geri almak",
+    "Rızanı istediğin an Ayarlar’daki Açık Rıza Metni sayfasından geri alabilirsin. Google hesabından çıkılır ve yeni yedek alınmaz. Drive’ındaki eski yedek kalır; silmek istersen önce Google yedeği sayfasında “Yedeği sil”e dokun."
+   ]
+  ],
+  "en": [
+   [
+    "What are you consenting to?",
+    "If you turn on Google backup: to your progress, settings and Google email address being processed for the backup, and to your progress and settings being saved in your own Drive account on Google's servers, which may be outside Türkiye."
+   ],
+   [
+    "Is it required?",
+    "No. If you don't consent, only Google backup stays off. The rest of the app works the same."
+   ],
+   [
+    "Withdrawing consent",
+    "You can withdraw your consent at any time on the Explicit consent page in Settings. You are signed out of Google and no new backups are made. The old backup stays in your Drive; to delete it, first tap \"Delete backup\" on the Google backup page."
+   ]
+  ],
+  "es": [
+   [
+    "¿A qué das tu consentimiento?",
+    "Si activas la copia en Google: a que tu progreso, tus ajustes y tu correo de Google se traten para hacer la copia, y a que tu progreso y tus ajustes se guarden en tu propia cuenta de Drive en los servidores de Google, que pueden estar fuera de Turquía."
+   ],
+   [
+    "¿Es obligatorio?",
+    "No. Si no das tu consentimiento, solo la copia en Google queda desactivada. El resto de la aplicación funciona igual."
+   ],
+   [
+    "Retirar el consentimiento",
+    "Puedes retirar tu consentimiento cuando quieras en la página Consentimiento explícito de Ajustes. Se cierra la sesión de Google y no se hacen más copias. La copia anterior sigue en tu Drive; si quieres eliminarla, hazlo antes en la página de la copia en Google."
+   ]
+  ],
+  "pt": [
+   [
+    "Com o que você está consentindo?",
+    "Se você ativar o backup no Google: com o tratamento do seu progresso, das suas configurações e do seu e-mail do Google para o backup, e com a gravação do seu progresso e das suas configurações na sua própria conta do Drive nos servidores do Google, que podem ficar fora da Turquia."
+   ],
+   [
+    "É obrigatório?",
+    "Não. Se você não consentir, só o backup no Google fica desativado. O resto do aplicativo funciona igual."
+   ],
+   [
+    "Retirar o consentimento",
+    "Você pode retirar seu consentimento quando quiser na página Consentimento explícito, nas configurações. Sua conta do Google é desconectada e nenhum novo backup é feito. O backup antigo continua no seu Drive; se quiser excluí-lo, faça isso antes na página do backup no Google."
+   ]
+  ],
+  "de": [
+   [
+    "Wozu gibst du deine Einwilligung?",
+    "Wenn du das Google-Backup einschaltest: dass dein Fortschritt, deine Einstellungen und deine Google-E-Mail-Adresse für das Backup verarbeitet werden und dass Fortschritt und Einstellungen in deinem eigenen Drive-Konto auf Servern von Google gespeichert werden, die auch außerhalb der Türkei stehen können."
+   ],
+   [
+    "Ist das Pflicht?",
+    "Nein. Ohne Einwilligung bleibt nur das Google-Backup aus. Der Rest der App funktioniert genauso."
+   ],
+   [
+    "Einwilligung widerrufen",
+    "Du kannst deine Einwilligung jederzeit in den Einstellungen unter „Ausdrückliche Einwilligung“ widerrufen. Du wirst von Google abgemeldet und es werden keine neuen Backups erstellt. Das alte Backup bleibt in deinem Drive; wenn du es löschen möchtest, tu das vorher auf der Seite des Google-Backups."
+   ]
+  ],
+  "fr": [
+   [
+    "À quoi consens-tu ?",
+    "Si tu actives la sauvegarde Google : au traitement de ta progression, de tes réglages et de ton adresse e-mail Google pour la sauvegarde, et à l'enregistrement de ta progression et de tes réglages dans ton propre compte Drive sur les serveurs de Google, qui peuvent se trouver hors de Turquie."
+   ],
+   [
+    "Est-ce obligatoire ?",
+    "Non. Sans consentement, seule la sauvegarde Google reste désactivée. Le reste de l'application fonctionne de la même façon."
+   ],
+   [
+    "Retirer ton consentement",
+    "Tu peux retirer ton consentement à tout moment sur la page Consentement explicite des réglages. Tu es déconnecté de Google et aucune nouvelle sauvegarde n'est faite. L'ancienne sauvegarde reste dans ton Drive ; pour la supprimer, fais-le d'abord sur la page de la sauvegarde Google."
+   ]
+  ],
+  "it": [
+   [
+    "A cosa dai il consenso?",
+    "Se attivi il backup su Google: al trattamento dei tuoi progressi, delle impostazioni e del tuo indirizzo e-mail Google per il backup, e al salvataggio di progressi e impostazioni nel tuo account Drive sui server di Google, che possono trovarsi fuori dalla Turchia."
+   ],
+   [
+    "È obbligatorio?",
+    "No. Senza consenso resta disattivato solo il backup su Google. Il resto dell'app funziona allo stesso modo."
+   ],
+   [
+    "Revocare il consenso",
+    "Puoi revocare il consenso in qualsiasi momento nella pagina Consenso esplicito delle impostazioni. Viene chiusa la sessione Google e non si fanno nuovi backup. Il vecchio backup resta nel tuo Drive; se vuoi eliminarlo, fallo prima nella pagina del backup su Google."
+   ]
+  ],
+  "ru": [
+   [
+    "На что ты даёшь согласие?",
+    "Если включить копию в Google: на обработку твоего прогресса, настроек и адреса почты Google для создания копии и на сохранение прогресса и настроек в твоём аккаунте Диска на серверах Google, которые могут находиться за пределами Турции."
+   ],
+   [
+    "Это обязательно?",
+    "Нет. Без согласия останется выключенной только копия в Google. Всё остальное работает так же."
+   ],
+   [
+    "Отзыв согласия",
+    "Согласие можно отозвать в любой момент в настройках, на странице «Явное согласие». Произойдёт выход из Google, новые копии создаваться не будут. Старая копия останется на твоём Диске; чтобы удалить её, сначала сделай это на странице копии в Google."
+   ]
+  ],
+  "ar": [
+   [
+    "على ماذا توافق؟",
+    "إذا فعّلت نسخة Google الاحتياطية: على معالجة تقدمك وإعداداتك وبريدك في Google من أجل النسخ الاحتياطي، وعلى حفظ تقدمك وإعداداتك في حساب Drive الخاص بك على خوادم Google التي قد تكون خارج تركيا."
+   ],
+   [
+    "هل هذا إلزامي؟",
+    "لا. إذا لم توافق فستبقى نسخة Google الاحتياطية وحدها متوقفة، ويعمل باقي التطبيق كما هو."
+   ],
+   [
+    "سحب الموافقة",
+    "يمكنك سحب موافقتك في أي وقت من صفحة الموافقة الصريحة في الإعدادات. يُسجَّل خروجك من Google ولا تُنشأ نسخ جديدة. تبقى النسخة القديمة في Drive؛ وإذا أردت حذفها فاحذفها أولًا من صفحة نسخة Google الاحتياطية."
+   ]
+  ],
+  "ja": [
+   [
+    "何に同意しますか？",
+    "Googleバックアップをオンにした場合に、学習記録、設定、Googleのメールアドレスをバックアップのために扱うこと、そして学習記録と設定を、トルコ国外にある可能性もあるGoogleのサーバー上の、あなた自身のドライブに保存することです。"
+   ],
+   [
+    "必須ですか？",
+    "いいえ。同意しない場合、Googleバックアップだけがオフのままになります。ほかの機能は同じように使えます。"
+   ],
+   [
+    "同意の取り消し",
+    "同意は、設定の「明示的な同意」ページでいつでも取り消せます。Googleからログアウトし、新しいバックアップは作られません。以前のバックアップはドライブに残ります。削除したい場合は、先にGoogleバックアップのページで削除してください。"
+   ]
+  ],
+  "ko": [
+   [
+    "무엇에 동의하나요?",
+    "Google 백업을 켜는 경우 학습 기록, 설정, Google 이메일 주소를 백업을 위해 처리하는 것과, 학습 기록과 설정을 튀르키예 밖에 있을 수도 있는 Google 서버의 내 Drive 계정에 저장하는 것에 동의합니다."
+   ],
+   [
+    "필수인가요?",
+    "아니요. 동의하지 않으면 Google 백업만 꺼진 상태로 유지되고 나머지 기능은 똑같이 작동합니다."
+   ],
+   [
+    "동의 철회",
+    "설정의 명시적 동의 페이지에서 언제든지 동의를 철회할 수 있습니다. Google에서 로그아웃되고 새 백업이 만들어지지 않습니다. 이전 백업은 Drive에 남으므로 삭제하려면 먼저 Google 백업 페이지에서 삭제하세요."
+   ]
+  ]
+ }
+}
